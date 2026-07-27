@@ -1,0 +1,32 @@
+.industries {
+  background: var(--white);
+  padding: 70px 0;
+}
+
+.industries__card {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  max-width: 426px;
+  padding: 36px 40px;
+}
+
+.industries__list li {
+  font-size: 16px;
+  color: var(--text-body);
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(13, 30, 76, 0.08);
+}
+
+.industries__list li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 900px) {
+  .industries {
+    padding: 48px 0;
+  }
+  .industries__card {
+    max-width: none;
+    padding: 28px 24px;
+  }
+}
